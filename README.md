@@ -8,19 +8,23 @@ Full-Stack Developer building scalable web & mobile applications.
 Focused on clean architecture, performance, and intuitive UX.
 
 ---
-Working on **TownTap**,
-          **Taxmate**,
-          **CreateDOT**,
-          **Moboui**, 
-          **SkillBox**.
+**TownTap** • **TaxMate** • **CreateDOT** • **MoboUI** • **SkillBox** • **NEXAPLYX AI** • **WebAble AI**
 
 ---
 
-**Tech:** React • Next.js • TypeScript • JavaScript • Go • Dart  
-React Native • Flutter • Node.js  
-AWS • Appwrite • Firebase • Supabase • PostgreSQL  
-Three.js • Chart.js  
+### 💻 Tech Stack
 
-Exploring System Design, Advanced React, and Web3.
+- **Programming Languages:** JavaScript • TypeScript • Python • Java • Go • Dart
+- **Frontend Development:** HTML • CSS • React.js • Next.js
+- **Backend Development:** Node.js • Express.js • REST APIs
+- **Mobile Development:** React Native • Expo • React Native CLI • Flutter
+- **AI & Automation:** Google Gemini API • AI Agents • Playwright
+- **Databases & Backend Platforms:** PostgreSQL • Supabase • Firebase • Appwrite
+- **Cloud & DevOps:** AWS • Git • GitHub • Docker
+- **3D, Animation & Visualization:** Three.js • Framer Motion • GSAP • Chart.js
 
+### 🌱 Currently Exploring
 
+System Design • Advanced React • Distributed Systems • Agentic AI • Web3 • CI/CD • Kubernetes • Terraform • Ansible • Prometheus
+
+---
