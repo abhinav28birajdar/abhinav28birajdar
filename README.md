@@ -8,7 +8,7 @@ Full-Stack Developer building scalable web & mobile applications.
 Focused on clean architecture, performance, and intuitive UX.
 
 ---
-**TownTap** • **TaxMate** • **CreateDOT** • **MoboUI** • **SkillBox** • **NEXAPLYX AI** • **WebAble AI**
+• **TownTap** • **SkillBox** • **Municipal corporation complaint app** • **TaxMate** • **CreateDOT** • **MoboUI** • **NEXAPLYX AI** • **WebAble AI**
 
 ---
 
