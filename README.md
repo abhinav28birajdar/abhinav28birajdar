@@ -8,9 +8,9 @@ Full-Stack Developer building scalable web & mobile applications.
 Focused on clean architecture, performance, and intuitive UX.
 
 ---
-### Working ON
+### Current projects
 
-• **TownTap** • **SkillBox** • **Municipal corporation complaint app** • **TaxMate** • **CreateDOT** • **MoboUI** • **NEXAPLYX AI** • **WebAble AI**
+**[TownTap](https://github.com/abhinav28birajdar/TownTap)** • **[SkillBox](https://github.com/abhinav28birajdar/SkillBOX)** • **[Municipal corporation complaint app](https://github.com/abhinav28birajdar/Municipal_Corporation_complaint_app)** • **[TaxMate](https://github.com/abhinav28birajdar/TaxMate)** • **[CreateDOT](https://github.com/abhinav28birajdar/CreateDot)** • **[MoboUI](https://github.com/abhinav28birajdar/MoboUI)** • **[NEXAPLYX AI](https://github.com/abhinav28birajdar/Nexaplyx.ai)** • **[WebAble AI](https://github.com/abhinav28birajdar/Webable.ai)**
 
 ---
 
