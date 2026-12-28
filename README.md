@@ -7,6 +7,11 @@
 Full-Stack Developer building scalable web & mobile applications.  
 Focused on clean architecture, performance, and intuitive UX.
 
+[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fabhinav28birajdar&query=%24.public_repos&label=Public%20repos&logo=github&logoColor=white&labelColor=2C3042&color=FF853D&style=flat)](https://github.com/abhinav28birajdar?tab=repositories)
+[![Merged pull requests](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Amerged%20author%3Aabhinav28birajdar&label=Merged%20PRs&labelColor=2C3042&color=FF853D&style=flat)](https://github.com/search?q=is%3Apr%20is%3Amerged%20author%3Aabhinav28birajdar&type=pullrequests)
+[![Stars received](https://img.shields.io/github/stars/abhinav28birajdar?label=Stars&labelColor=2C3042&color=FF853D&style=flat)](https://github.com/abhinav28birajdar?tab=repositories&sort=stargazers)
+[![GitHub followers](https://img.shields.io/github/followers/abhinav28birajdar?label=Followers&labelColor=2C3042&color=FF853D&style=flat)](https://github.com/abhinav28birajdar?tab=followers)
+
 ---
 ### Working ON
 
